@@ -31,3 +31,19 @@ Challenge B:
 
 ***
 ### Day #03
+
+Challenge A:
+
+| Time | Rank | Score |
+| ---- | ---- | ----- |
+| 15:21:32 | #8980 | 0 |
+
+Challenge B:
+
+| Time | Rank | Score |
+| ---- | ---- | ----- |
+| 15:35:50 | #6050 | 0 |
+
+
+***
+### Day #04
