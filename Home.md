@@ -47,3 +47,19 @@ Challenge B:
 
 ***
 ### Day #04
+
+Challenge A:
+
+| Time | Rank | Score |
+| ---- | ---- | ----- |
+| 07:14:46 | #6494 | 0 |
+
+Challenge B:
+
+| Time | Rank | Score |
+| ---- | ---- | ----- |
+| 10:34:00 | #7325 | 0 |
+
+
+***
+### Day #05
